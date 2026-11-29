@@ -1,5 +1,5 @@
-# Nazo-no-Kanojo-X
-My experience with Nazo no Kanojo X
+
+
 <html]>
 <head>
 <title> Minha experiência singular com Nazo no Kanojo X </title>
